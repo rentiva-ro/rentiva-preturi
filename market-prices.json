@@ -3,12 +3,12 @@
   "page": "https://rentiva.ro/indicele-rentiva",
   "format": 2,
   "classificationVersion": "rentiva-2026-10-v3-b8d7302b:32dff4164db9:44136fa355b3:caroserie-baza-1:generatie-recenta-1:full-casco-5",
-  "updatedAt": "2026-12-07",
-  "eurRon": 5.3477,
+  "updatedAt": "2026-12-14",
+  "eurRon": 5.3496,
   "firmsChecked": 153,
   "firmsUsed": 110,
   "firmsQuoted": 98,
-  "carsUsed": 1347,
+  "carsUsed": 1314,
   "categories": [
     {
       "id": "mini",
@@ -17,18 +17,18 @@
       "examples": [
         "Toyota Aygo",
         "Volkswagen up! 3 uși",
-        "Fiat 500"
+        "Skoda Citigo 3 uși"
       ],
       "thin": false,
       "reference": null,
       "durations": {
         "short": {
-          "models": 21,
+          "models": 22,
           "stats": {
-            "firms": 20,
-            "median": 35,
-            "p25": 25,
-            "p75": 45,
+            "firms": 21,
+            "median": 45,
+            "p25": 30,
+            "p75": 50,
             "tentative": false
           }
         },
@@ -36,7 +36,7 @@
           "models": 21,
           "stats": {
             "firms": 20,
-            "median": 35,
+            "median": 40,
             "p25": 25,
             "p75": 45,
             "tentative": false
@@ -46,26 +46,26 @@
           "models": 20,
           "stats": {
             "firms": 19,
-            "median": 25,
+            "median": 35,
             "p25": 25,
-            "p75": 40,
+            "p75": 45,
             "tentative": false
           }
         },
         "long": {
-          "models": 18,
+          "models": 19,
           "stats": {
-            "firms": 17,
+            "firms": 18,
             "median": 30,
             "p25": 20,
-            "p75": 35,
+            "p75": 40,
             "tentative": false
           }
         }
       },
       "deposit": {
         "stats": {
-          "firms": 17,
+          "firms": 18,
           "zeroPct": 70,
           "tentative": false,
           "positive": {
@@ -91,39 +91,39 @@
       "reference": null,
       "durations": {
         "short": {
-          "models": 223,
+          "models": 220,
           "stats": {
             "firms": 85,
-            "median": 45,
-            "p25": 40,
-            "p75": 55,
+            "median": 50,
+            "p25": 45,
+            "p75": 65,
             "tentative": false
           }
         },
         "week": {
-          "models": 221,
+          "models": 219,
           "stats": {
-            "firms": 87,
-            "median": 40,
-            "p25": 30,
-            "p75": 45,
+            "firms": 85,
+            "median": 45,
+            "p25": 35,
+            "p75": 55,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 223,
+          "models": 216,
           "stats": {
-            "firms": 85,
-            "median": 35,
-            "p25": 30,
-            "p75": 40,
+            "firms": 83,
+            "median": 40,
+            "p25": 35,
+            "p75": 45,
             "tentative": false
           }
         },
         "long": {
-          "models": 212,
+          "models": 209,
           "stats": {
-            "firms": 80,
+            "firms": 79,
             "median": 35,
             "p25": 30,
             "p75": 40,
@@ -133,11 +133,11 @@
       },
       "deposit": {
         "stats": {
-          "firms": 84,
-          "zeroPct": 75,
+          "firms": 85,
+          "zeroPct": 70,
           "tentative": false,
           "positive": {
-            "firms": 23,
+            "firms": 24,
             "median": 100,
             "p25": 100,
             "p75": 200,
@@ -159,41 +159,41 @@
       "reference": null,
       "durations": {
         "short": {
-          "models": 249,
+          "models": 238,
           "stats": {
-            "firms": 86,
-            "median": 55,
-            "p25": 45,
-            "p75": 70,
+            "firms": 85,
+            "median": 60,
+            "p25": 50,
+            "p75": 75,
             "tentative": false
           }
         },
         "week": {
-          "models": 236,
+          "models": 228,
           "stats": {
-            "firms": 86,
-            "median": 45,
-            "p25": 35,
+            "firms": 84,
+            "median": 50,
+            "p25": 40,
             "p75": 60,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 235,
+          "models": 227,
           "stats": {
-            "firms": 84,
-            "median": 40,
-            "p25": 35,
-            "p75": 50,
+            "firms": 82,
+            "median": 45,
+            "p25": 40,
+            "p75": 60,
             "tentative": false
           }
         },
         "long": {
-          "models": 219,
+          "models": 216,
           "stats": {
-            "firms": 80,
+            "firms": 78,
             "median": 40,
-            "p25": 30,
+            "p25": 35,
             "p75": 50,
             "tentative": false
           }
@@ -201,11 +201,11 @@
       },
       "deposit": {
         "stats": {
-          "firms": 82,
+          "firms": 80,
           "zeroPct": 75,
           "tentative": false,
           "positive": {
-            "firms": 22,
+            "firms": 21,
             "median": 150,
             "p25": 100,
             "p75": 300,
@@ -230,46 +230,46 @@
           "models": 108,
           "stats": {
             "firms": 57,
-            "median": 55,
-            "p25": 45,
-            "p75": 70,
+            "median": 65,
+            "p25": 50,
+            "p75": 80,
             "tentative": false
           }
         },
         "week": {
-          "models": 107,
+          "models": 105,
           "stats": {
-            "firms": 57,
-            "median": 45,
+            "firms": 56,
+            "median": 55,
+            "p25": 40,
+            "p75": 65,
+            "tentative": false
+          }
+        },
+        "twoWeeks": {
+          "models": 106,
+          "stats": {
+            "firms": 56,
+            "median": 50,
             "p25": 40,
             "p75": 60,
             "tentative": false
           }
         },
-        "twoWeeks": {
-          "models": 108,
+        "long": {
+          "models": 103,
           "stats": {
-            "firms": 57,
-            "median": 40,
+            "firms": 53,
+            "median": 45,
             "p25": 35,
             "p75": 55,
-            "tentative": false
-          }
-        },
-        "long": {
-          "models": 105,
-          "stats": {
-            "firms": 54,
-            "median": 40,
-            "p25": 35,
-            "p75": 50,
             "tentative": false
           }
         }
       },
       "deposit": {
         "stats": {
-          "firms": 56,
+          "firms": 55,
           "zeroPct": 75,
           "tentative": false,
           "positive": {
@@ -295,56 +295,56 @@
       "reference": null,
       "durations": {
         "short": {
-          "models": 41,
+          "models": 40,
           "stats": {
-            "firms": 31,
-            "median": 70,
-            "p25": 55,
-            "p75": 90,
+            "firms": 30,
+            "median": 85,
+            "p25": 65,
+            "p75": 105,
             "tentative": false
           }
         },
         "week": {
-          "models": 38,
+          "models": 36,
           "stats": {
-            "firms": 29,
-            "median": 65,
-            "p25": 50,
-            "p75": 70,
+            "firms": 27,
+            "median": 70,
+            "p25": 55,
+            "p75": 85,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 42,
+          "models": 40,
           "stats": {
-            "firms": 32,
-            "median": 55,
-            "p25": 45,
-            "p75": 65,
+            "firms": 30,
+            "median": 60,
+            "p25": 50,
+            "p75": 75,
             "tentative": false
           }
         },
         "long": {
-          "models": 42,
+          "models": 39,
           "stats": {
-            "firms": 32,
-            "median": 50,
-            "p25": 40,
-            "p75": 60,
+            "firms": 29,
+            "median": 55,
+            "p25": 45,
+            "p75": 70,
             "tentative": false
           }
         }
       },
       "deposit": {
         "stats": {
-          "firms": 32,
+          "firms": 30,
           "zeroPct": 80,
           "tentative": false,
           "positive": {
-            "firms": 7,
-            "median": 300,
+            "firms": 6,
+            "median": 200,
             "p25": 100,
-            "p75": 350,
+            "p75": 300,
             "tentative": true
           }
         }
@@ -366,9 +366,9 @@
           "models": 16,
           "stats": {
             "firms": 15,
-            "median": 95,
-            "p25": 75,
-            "p75": 115,
+            "median": 105,
+            "p25": 85,
+            "p75": 120,
             "tentative": false
           }
         },
@@ -376,27 +376,27 @@
           "models": 16,
           "stats": {
             "firms": 15,
-            "median": 85,
+            "median": 95,
             "p25": 70,
             "p75": 100,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 16,
+          "models": 15,
           "stats": {
             "firms": 15,
-            "median": 70,
+            "median": 80,
             "p25": 65,
-            "p75": 95,
+            "p75": 100,
             "tentative": false
           }
         },
         "long": {
-          "models": 15,
+          "models": 14,
           "stats": {
-            "firms": 15,
-            "median": 65,
+            "firms": 14,
+            "median": 70,
             "p25": 60,
             "p75": 85,
             "tentative": false
@@ -431,50 +431,50 @@
       "reference": null,
       "durations": {
         "short": {
-          "models": 34,
+          "models": 32,
           "stats": {
-            "firms": 21,
-            "median": 130,
+            "firms": 20,
+            "median": 140,
             "p25": 115,
-            "p75": 165,
+            "p75": 190,
             "tentative": false
           }
         },
         "week": {
-          "models": 37,
+          "models": 35,
           "stats": {
-            "firms": 22,
-            "median": 110,
-            "p25": 90,
-            "p75": 145,
+            "firms": 21,
+            "median": 120,
+            "p25": 100,
+            "p75": 160,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 34,
+          "models": 33,
           "stats": {
             "firms": 21,
             "median": 105,
-            "p25": 75,
+            "p25": 85,
             "p75": 125,
             "tentative": false
           }
         },
         "long": {
-          "models": 34,
+          "models": 33,
           "stats": {
             "firms": 21,
             "median": 90,
-            "p25": 75,
-            "p75": 120,
+            "p25": 80,
+            "p75": 115,
             "tentative": false
           }
         }
       },
       "deposit": {
         "stats": {
-          "firms": 22,
-          "zeroPct": 70,
+          "firms": 21,
+          "zeroPct": 65,
           "tentative": false,
           "positive": {
             "firms": 7,
@@ -499,22 +499,22 @@
       "reference": null,
       "durations": {
         "short": {
-          "models": 38,
+          "models": 37,
           "stats": {
             "firms": 19,
-            "median": 170,
-            "p25": 100,
-            "p75": 250,
+            "median": 185,
+            "p25": 115,
+            "p75": 290,
             "tentative": false
           }
         },
         "week": {
-          "models": 39,
+          "models": 38,
           "stats": {
             "firms": 20,
-            "median": 130,
+            "median": 135,
             "p25": 85,
-            "p75": 180,
+            "p75": 205,
             "tentative": false
           }
         },
@@ -522,9 +522,9 @@
           "models": 37,
           "stats": {
             "firms": 19,
-            "median": 120,
-            "p25": 85,
-            "p75": 150,
+            "median": 125,
+            "p25": 90,
+            "p75": 165,
             "tentative": false
           }
         },
@@ -533,7 +533,7 @@
           "stats": {
             "firms": 19,
             "median": 110,
-            "p25": 75,
+            "p25": 85,
             "p75": 140,
             "tentative": false
           }
@@ -548,7 +548,7 @@
             "firms": 10,
             "median": 300,
             "p25": 200,
-            "p75": 350,
+            "p75": 450,
             "tentative": false
           }
         }
@@ -566,22 +566,22 @@
       "reference": null,
       "durations": {
         "short": {
-          "models": 20,
+          "models": 21,
           "stats": {
-            "firms": 19,
-            "median": 55,
-            "p25": 45,
-            "p75": 65,
+            "firms": 20,
+            "median": 60,
+            "p25": 50,
+            "p75": 70,
             "tentative": false
           }
         },
         "week": {
-          "models": 18,
+          "models": 19,
           "stats": {
-            "firms": 17,
-            "median": 40,
-            "p25": 30,
-            "p75": 50,
+            "firms": 18,
+            "median": 50,
+            "p25": 40,
+            "p75": 55,
             "tentative": false
           }
         },
@@ -589,17 +589,17 @@
           "models": 19,
           "stats": {
             "firms": 18,
-            "median": 35,
+            "median": 45,
             "p25": 30,
             "p75": 50,
             "tentative": false
           }
         },
         "long": {
-          "models": 19,
+          "models": 20,
           "stats": {
-            "firms": 18,
-            "median": 35,
+            "firms": 19,
+            "median": 40,
             "p25": 30,
             "p75": 45,
             "tentative": false
@@ -608,7 +608,7 @@
       },
       "deposit": {
         "stats": {
-          "firms": 19,
+          "firms": 20,
           "zeroPct": 80,
           "tentative": false,
           "positive": null
@@ -628,32 +628,32 @@
       "reference": null,
       "durations": {
         "short": {
-          "models": 184,
+          "models": 176,
           "stats": {
-            "firms": 66,
-            "median": 60,
-            "p25": 55,
-            "p75": 80,
+            "firms": 67,
+            "median": 70,
+            "p25": 60,
+            "p75": 85,
             "tentative": false
           }
         },
         "week": {
-          "models": 182,
+          "models": 169,
           "stats": {
-            "firms": 65,
-            "median": 55,
-            "p25": 40,
-            "p75": 65,
+            "firms": 64,
+            "median": 60,
+            "p25": 50,
+            "p75": 70,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 174,
+          "models": 169,
           "stats": {
             "firms": 63,
             "median": 50,
-            "p25": 40,
-            "p75": 55,
+            "p25": 45,
+            "p75": 60,
             "tentative": false
           }
         },
@@ -670,7 +670,7 @@
       },
       "deposit": {
         "stats": {
-          "firms": 63,
+          "firms": 64,
           "zeroPct": 80,
           "tentative": false,
           "positive": {
@@ -690,28 +690,28 @@
       "examples": [
         "Cupra Formentor",
         "Nissan Qashqai",
-        "Peugeot 3008"
+        "Skoda Karoq"
       ],
       "thin": false,
       "reference": null,
       "durations": {
         "short": {
-          "models": 66,
+          "models": 63,
           "stats": {
-            "firms": 37,
-            "median": 80,
-            "p25": 65,
+            "firms": 35,
+            "median": 85,
+            "p25": 75,
             "p75": 110,
             "tentative": false
           }
         },
         "week": {
-          "models": 65,
+          "models": 62,
           "stats": {
-            "firms": 36,
-            "median": 70,
-            "p25": 50,
-            "p75": 80,
+            "firms": 33,
+            "median": 75,
+            "p25": 60,
+            "p75": 95,
             "tentative": false
           }
         },
@@ -719,9 +719,9 @@
           "models": 62,
           "stats": {
             "firms": 34,
-            "median": 60,
-            "p25": 50,
-            "p75": 75,
+            "median": 65,
+            "p25": 60,
+            "p75": 80,
             "tentative": false
           }
         },
@@ -729,7 +729,7 @@
           "models": 60,
           "stats": {
             "firms": 34,
-            "median": 55,
+            "median": 60,
             "p25": 50,
             "p75": 65,
             "tentative": false
@@ -738,7 +738,7 @@
       },
       "deposit": {
         "stats": {
-          "firms": 36,
+          "firms": 34,
           "zeroPct": 85,
           "tentative": false,
           "positive": {
@@ -764,49 +764,49 @@
       "reference": null,
       "durations": {
         "short": {
-          "models": 81,
+          "models": 77,
           "stats": {
-            "firms": 39,
-            "median": 95,
-            "p25": 75,
-            "p75": 135,
+            "firms": 36,
+            "median": 110,
+            "p25": 85,
+            "p75": 155,
             "tentative": false
           }
         },
         "week": {
-          "models": 77,
+          "models": 73,
           "stats": {
-            "firms": 38,
-            "median": 85,
-            "p25": 65,
-            "p75": 115,
+            "firms": 35,
+            "median": 105,
+            "p25": 70,
+            "p75": 130,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 74,
+          "models": 69,
           "stats": {
-            "firms": 35,
-            "median": 75,
-            "p25": 60,
-            "p75": 100,
+            "firms": 32,
+            "median": 90,
+            "p25": 70,
+            "p75": 110,
             "tentative": false
           }
         },
         "long": {
-          "models": 70,
+          "models": 69,
           "stats": {
-            "firms": 33,
+            "firms": 32,
             "median": 75,
-            "p25": 60,
-            "p75": 85,
+            "p25": 65,
+            "p75": 90,
             "tentative": false
           }
         }
       },
       "deposit": {
         "stats": {
-          "firms": 39,
+          "firms": 36,
           "zeroPct": 80,
           "tentative": false,
           "positive": {
@@ -826,7 +826,7 @@
       "examples": [
         "BMW X3",
         "Mercedes-Benz GLB",
-        "Ford Ranger Double Cab"
+        "BYD Seal U DM-i"
       ],
       "thin": false,
       "reference": null,
@@ -834,39 +834,39 @@
         "short": {
           "models": 34,
           "stats": {
-            "firms": 24,
+            "firms": 25,
             "median": 125,
-            "p25": 90,
-            "p75": 155,
+            "p25": 105,
+            "p75": 215,
             "tentative": false
           }
         },
         "week": {
-          "models": 34,
+          "models": 32,
           "stats": {
-            "firms": 24,
+            "firms": 23,
             "median": 110,
-            "p25": 75,
-            "p75": 130,
+            "p25": 85,
+            "p75": 155,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 34,
+          "models": 32,
           "stats": {
-            "firms": 24,
+            "firms": 23,
             "median": 90,
-            "p25": 75,
-            "p75": 115,
+            "p25": 85,
+            "p75": 125,
             "tentative": false
           }
         },
         "long": {
-          "models": 33,
+          "models": 32,
           "stats": {
-            "firms": 24,
-            "median": 85,
-            "p25": 70,
+            "firms": 23,
+            "median": 90,
+            "p25": 75,
             "p75": 100,
             "tentative": false
           }
@@ -874,7 +874,7 @@
       },
       "deposit": {
         "stats": {
-          "firms": 24,
+          "firms": 25,
           "zeroPct": 60,
           "tentative": false,
           "positive": {
@@ -899,32 +899,32 @@
       "reference": null,
       "durations": {
         "short": {
-          "models": 21,
+          "models": 20,
           "stats": {
-            "firms": 16,
-            "median": 165,
+            "firms": 15,
+            "median": 185,
             "p25": 130,
-            "p75": 195,
+            "p75": 210,
             "tentative": false
           }
         },
         "week": {
-          "models": 21,
+          "models": 20,
           "stats": {
-            "firms": 16,
-            "median": 120,
-            "p25": 105,
-            "p75": 180,
+            "firms": 15,
+            "median": 145,
+            "p25": 110,
+            "p75": 190,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 21,
+          "models": 20,
           "stats": {
-            "firms": 16,
-            "median": 115,
-            "p25": 95,
-            "p75": 150,
+            "firms": 15,
+            "median": 125,
+            "p25": 100,
+            "p75": 155,
             "tentative": false
           }
         },
@@ -932,8 +932,8 @@
           "models": 20,
           "stats": {
             "firms": 15,
-            "median": 110,
-            "p25": 85,
+            "median": 115,
+            "p25": 90,
             "p75": 125,
             "tentative": false
           }
@@ -941,8 +941,8 @@
       },
       "deposit": {
         "stats": {
-          "firms": 16,
-          "zeroPct": 45,
+          "firms": 15,
+          "zeroPct": 40,
           "tentative": false,
           "positive": {
             "firms": 9,
@@ -969,48 +969,48 @@
         "short": {
           "models": 68,
           "stats": {
-            "firms": 25,
+            "firms": 24,
             "median": 245,
-            "p25": 140,
-            "p75": 315,
+            "p25": 155,
+            "p75": 350,
             "tentative": false
           }
         },
         "week": {
           "models": 69,
           "stats": {
-            "firms": 26,
-            "median": 205,
-            "p25": 120,
-            "p75": 250,
+            "firms": 25,
+            "median": 220,
+            "p25": 140,
+            "p75": 255,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 66,
+          "models": 68,
           "stats": {
-            "firms": 23,
-            "median": 170,
-            "p25": 110,
-            "p75": 200,
+            "firms": 24,
+            "median": 175,
+            "p25": 125,
+            "p75": 225,
             "tentative": false
           }
         },
         "long": {
-          "models": 66,
+          "models": 68,
           "stats": {
-            "firms": 23,
-            "median": 145,
-            "p25": 100,
-            "p75": 170,
+            "firms": 24,
+            "median": 160,
+            "p25": 110,
+            "p75": 175,
             "tentative": false
           }
         }
       },
       "deposit": {
         "stats": {
-          "firms": 25,
-          "zeroPct": 50,
+          "firms": 24,
+          "zeroPct": 45,
           "tentative": false,
           "positive": {
             "firms": 13,
@@ -1103,7 +1103,7 @@
           "models": 25,
           "stats": {
             "firms": 20,
-            "median": 85,
+            "median": 90,
             "p25": 70,
             "p75": 130,
             "tentative": false
@@ -1113,9 +1113,9 @@
           "models": 26,
           "stats": {
             "firms": 21,
-            "median": 65,
+            "median": 70,
             "p25": 60,
-            "p75": 90,
+            "p75": 95,
             "tentative": false
           }
         },
@@ -1123,9 +1123,9 @@
           "models": 25,
           "stats": {
             "firms": 20,
-            "median": 60,
+            "median": 70,
             "p25": 55,
-            "p75": 80,
+            "p75": 95,
             "tentative": false
           }
         },
@@ -1133,9 +1133,9 @@
           "models": 25,
           "stats": {
             "firms": 20,
-            "median": 60,
+            "median": 65,
             "p25": 50,
-            "p75": 75,
+            "p75": 85,
             "tentative": false
           }
         }
@@ -1171,9 +1171,9 @@
           "models": 13,
           "stats": {
             "firms": 11,
-            "median": 160,
-            "p25": 135,
-            "p75": 195,
+            "median": 165,
+            "p25": 155,
+            "p75": 205,
             "tentative": false
           }
         },
@@ -1181,18 +1181,18 @@
           "models": 13,
           "stats": {
             "firms": 11,
-            "median": 145,
-            "p25": 110,
+            "median": 155,
+            "p25": 135,
             "p75": 165,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 13,
+          "models": 12,
           "stats": {
-            "firms": 11,
-            "median": 125,
-            "p25": 105,
+            "firms": 10,
+            "median": 135,
+            "p25": 120,
             "p75": 140,
             "tentative": false
           }
@@ -1202,8 +1202,8 @@
           "stats": {
             "firms": 10,
             "median": 110,
-            "p25": 100,
-            "p75": 130,
+            "p25": 95,
+            "p75": 125,
             "tentative": false
           }
         }
@@ -1233,29 +1233,29 @@
           "models": 45,
           "stats": {
             "firms": 34,
-            "median": 120,
-            "p25": 90,
-            "p75": 155,
+            "median": 135,
+            "p25": 100,
+            "p75": 170,
             "tentative": false
           }
         },
         "week": {
-          "models": 46,
+          "models": 45,
           "stats": {
             "firms": 34,
-            "median": 105,
-            "p25": 80,
-            "p75": 130,
+            "median": 115,
+            "p25": 95,
+            "p75": 140,
             "tentative": false
           }
         },
         "twoWeeks": {
-          "models": 45,
+          "models": 44,
           "stats": {
             "firms": 35,
-            "median": 90,
-            "p25": 70,
-            "p75": 115,
+            "median": 100,
+            "p25": 80,
+            "p75": 125,
             "tentative": false
           }
         },
@@ -1263,9 +1263,9 @@
           "models": 43,
           "stats": {
             "firms": 34,
-            "median": 90,
+            "median": 95,
             "p25": 70,
-            "p75": 115,
+            "p75": 120,
             "tentative": false
           }
         }
@@ -1354,9 +1354,9 @@
     {
       "month": "2027-01",
       "tag": null,
-      "measuredAt": "2026-12-07",
-      "leadDays": 42,
-      "firms": 71,
+      "measuredAt": "2026-12-14",
+      "leadDays": 35,
+      "firms": 75,
       "index": {
         "short": 1,
         "week": 1,
@@ -1364,67 +1364,67 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 70,
-        "week": 71,
-        "twoWeeks": 68,
+        "short": 75,
+        "week": 73,
+        "twoWeeks": 72,
         "long": 66
       },
       "indexMeasured": {
-        "short": 70,
-        "week": 71,
-        "twoWeeks": 68,
+        "short": 75,
+        "week": 73,
+        "twoWeeks": 72,
         "long": 66
       },
       "dynamicIndex": {
-        "short": 0.97,
-        "week": 0.92,
-        "twoWeeks": 0.93,
-        "long": 0.93
+        "short": 0.9,
+        "week": 0.89,
+        "twoWeeks": 0.91,
+        "long": 0.92
       },
       "dynamicFirms": {
-        "short": 38,
-        "week": 40,
-        "twoWeeks": 38,
-        "long": 38
+        "short": 42,
+        "week": 42,
+        "twoWeeks": 40,
+        "long": 36
       },
       "dynamicMeasured": {
-        "short": 38,
-        "week": 40,
-        "twoWeeks": 38,
-        "long": 38
+        "short": 42,
+        "week": 42,
+        "twoWeeks": 40,
+        "long": 36
       },
-      "dynamicShare": 0.55,
+      "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 24,
-          "index": 0.87
-        },
-        "week": {
-          "firms": 28,
+          "firms": 33,
           "index": 0.88
         },
+        "week": {
+          "firms": 33,
+          "index": 0.86
+        },
         "twoWeeks": {
-          "firms": 26,
-          "index": 0.89
+          "firms": 33,
+          "index": 0.86
         },
         "long": {
-          "firms": 24,
-          "index": 0.85
+          "firms": 30,
+          "index": 0.88
         }
       },
       "movingCompanies": {
-        "short": 24,
-        "week": 28,
-        "twoWeeks": 26,
-        "long": 24
+        "short": 33,
+        "week": 33,
+        "twoWeeks": 33,
+        "long": 30
       }
     },
     {
       "month": "2027-02",
       "tag": null,
-      "measuredAt": "2026-12-07",
-      "leadDays": 70,
-      "firms": 71,
+      "measuredAt": "2026-12-14",
+      "leadDays": 63,
+      "firms": 74,
       "index": {
         "short": 1,
         "week": 1,
@@ -1432,59 +1432,59 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 70,
-        "week": 71,
-        "twoWeeks": 68,
-        "long": 66
+        "short": 74,
+        "week": 72,
+        "twoWeeks": 73,
+        "long": 67
       },
       "indexMeasured": {
-        "short": 70,
-        "week": 71,
-        "twoWeeks": 68,
-        "long": 66
+        "short": 74,
+        "week": 72,
+        "twoWeeks": 73,
+        "long": 67
       },
       "dynamicIndex": {
-        "short": 0.93,
-        "week": 0.91,
-        "twoWeeks": 0.91,
-        "long": 0.91
+        "short": 0.85,
+        "week": 0.83,
+        "twoWeeks": 0.85,
+        "long": 0.87
       },
       "dynamicFirms": {
-        "short": 39,
+        "short": 41,
         "week": 41,
-        "twoWeeks": 38,
-        "long": 38
+        "twoWeeks": 41,
+        "long": 37
       },
       "dynamicMeasured": {
-        "short": 39,
+        "short": 41,
         "week": 41,
-        "twoWeeks": 38,
-        "long": 38
+        "twoWeeks": 41,
+        "long": 37
       },
-      "dynamicShare": 0.6,
+      "dynamicShare": 0.55,
       "moving": {
         "short": {
-          "firms": 26,
-          "index": 0.85
-        },
-        "week": {
-          "firms": 29,
+          "firms": 35,
           "index": 0.83
         },
+        "week": {
+          "firms": 35,
+          "index": 0.82
+        },
         "twoWeeks": {
-          "firms": 28,
+          "firms": 37,
           "index": 0.83
         },
         "long": {
-          "firms": 27,
-          "index": 0.83
+          "firms": 31,
+          "index": 0.85
         }
       },
       "movingCompanies": {
-        "short": 26,
-        "week": 29,
-        "twoWeeks": 28,
-        "long": 27
+        "short": 35,
+        "week": 35,
+        "twoWeeks": 37,
+        "long": 31
       }
     },
     {
@@ -1492,7 +1492,7 @@
       "tag": null,
       "measuredAt": "2026-12-07",
       "leadDays": 98,
-      "firms": 69,
+      "firms": 71,
       "index": {
         "short": 1,
         "week": 1,
@@ -1500,66 +1500,67 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 68,
-        "week": 69,
-        "twoWeeks": 67,
-        "long": 65
+        "short": 71,
+        "week": 71,
+        "twoWeeks": 70,
+        "long": 66
       },
       "indexMeasured": {
-        "short": 68,
-        "week": 69,
-        "twoWeeks": 67,
-        "long": 65
+        "short": 71,
+        "week": 71,
+        "twoWeeks": 70,
+        "long": 66
       },
       "dynamicIndex": {
-        "short": 0.94,
-        "week": 0.91,
-        "twoWeeks": 0.9,
-        "long": 0.91
+        "short": 0.98,
+        "week": 0.94,
+        "twoWeeks": 0.95,
+        "long": 0.93
       },
       "dynamicFirms": {
-        "short": 39,
-        "week": 41,
-        "twoWeeks": 39,
-        "long": 39
+        "short": 40,
+        "week": 42,
+        "twoWeeks": 40,
+        "long": 38
       },
       "dynamicMeasured": {
-        "short": 39,
-        "week": 41,
-        "twoWeeks": 39,
-        "long": 39
+        "short": 40,
+        "week": 42,
+        "twoWeeks": 40,
+        "long": 38
       },
       "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 26,
-          "index": 0.85
+          "firms": 27,
+          "index": 0.9
         },
         "week": {
-          "firms": 27,
-          "index": 0.84
+          "firms": 29,
+          "index": 0.91
         },
         "twoWeeks": {
-          "firms": 29,
-          "index": 0.83
+          "firms": 28,
+          "index": 0.91
         },
         "long": {
-          "firms": 27,
-          "index": 0.85
+          "firms": 28,
+          "index": 0.91
         }
       },
       "movingCompanies": {
-        "short": 26,
-        "week": 27,
-        "twoWeeks": 29,
-        "long": 27
+        "short": 27,
+        "week": 29,
+        "twoWeeks": 28,
+        "long": 28
       }
     },
     {
       "month": "2027-04",
       "tag": null,
-      "measuredAt": "2026-11-16",
-      "firms": 67,
+      "measuredAt": "2026-12-14",
+      "leadDays": 119,
+      "firms": 74,
       "index": {
         "short": 1,
         "week": 1,
@@ -1567,82 +1568,66 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 67,
-        "week": 67,
-        "twoWeeks": 66,
-        "long": 64
+        "short": 74,
+        "week": 74,
+        "twoWeeks": 73,
+        "long": 68
       },
       "indexMeasured": {
-        "short": 67,
-        "week": 67,
-        "twoWeeks": 66,
-        "long": 64
+        "short": 74,
+        "week": 74,
+        "twoWeeks": 73,
+        "long": 68
       },
       "dynamicIndex": {
-        "short": 1,
-        "week": 1.01,
-        "twoWeeks": 1.01,
-        "long": 1.04
+        "short": 0.91,
+        "week": 0.9,
+        "twoWeeks": 0.91,
+        "long": 0.97
       },
       "dynamicFirms": {
-        "short": 39,
-        "week": 40,
-        "twoWeeks": 39,
-        "long": 39
+        "short": 41,
+        "week": 43,
+        "twoWeeks": 42,
+        "long": 38
       },
       "dynamicMeasured": {
-        "short": 39,
-        "week": 40,
-        "twoWeeks": 39,
-        "long": 39
+        "short": 41,
+        "week": 43,
+        "twoWeeks": 42,
+        "long": 38
       },
       "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 24,
-          "index": 1.04
+          "firms": 34,
+          "index": 0.87
         },
         "week": {
-          "firms": 29,
-          "index": 1.03
+          "firms": 36,
+          "index": 0.85
         },
         "twoWeeks": {
-          "firms": 23,
-          "index": 1.09
+          "firms": 36,
+          "index": 0.87
         },
         "long": {
-          "firms": 28,
-          "index": 1.14
+          "firms": 30,
+          "index": 0.93
         }
       },
       "movingCompanies": {
-        "short": 24,
-        "week": 29,
-        "twoWeeks": 23,
-        "long": 28
-      },
-      "stock": {
-        "short": {
-          "firms": 5,
-          "measured": 75,
-          "missingPct": 11
-        },
-        "week": null,
-        "twoWeeks": null,
-        "long": null
-      },
-      "stockCompanies": {
-        "short": 5,
-        "week": 0,
-        "twoWeeks": 0,
-        "long": 0
+        "short": 34,
+        "week": 36,
+        "twoWeeks": 36,
+        "long": 30
       }
     },
     {
       "month": "2027-05",
       "tag": "paste",
       "measuredAt": "2026-11-23",
-      "firms": 65,
+      "firms": 66,
       "index": {
         "short": 1,
         "week": 1,
@@ -1650,59 +1635,59 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 65,
-        "week": 65,
-        "twoWeeks": 64,
-        "long": 61
+        "short": 66,
+        "week": 66,
+        "twoWeeks": 66,
+        "long": 60
       },
       "indexMeasured": {
-        "short": 65,
-        "week": 65,
-        "twoWeeks": 64,
-        "long": 61
+        "short": 66,
+        "week": 66,
+        "twoWeeks": 66,
+        "long": 60
       },
       "dynamicIndex": {
-        "short": 1,
-        "week": 1,
-        "twoWeeks": 1,
-        "long": 1
+        "short": 1.07,
+        "week": 1.06,
+        "twoWeeks": 1.09,
+        "long": 1.05
       },
       "dynamicFirms": {
-        "short": 37,
-        "week": 38,
-        "twoWeeks": 37,
-        "long": 36
+        "short": 39,
+        "week": 40,
+        "twoWeeks": 39,
+        "long": 35
       },
       "dynamicMeasured": {
-        "short": 37,
-        "week": 38,
-        "twoWeeks": 37,
-        "long": 36
+        "short": 39,
+        "week": 40,
+        "twoWeeks": 39,
+        "long": 35
       },
       "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 25,
-          "index": 1.02
+          "firms": 30,
+          "index": 1.14
         },
         "week": {
-          "firms": 22,
-          "index": 1.04
+          "firms": 28,
+          "index": 1.17
         },
         "twoWeeks": {
-          "firms": 26,
-          "index": 1.05
+          "firms": 33,
+          "index": 1.16
         },
         "long": {
-          "firms": 23,
-          "index": 1.07
+          "firms": 26,
+          "index": 1.17
         }
       },
       "movingCompanies": {
-        "short": 25,
-        "week": 22,
-        "twoWeeks": 26,
-        "long": 23
+        "short": 30,
+        "week": 28,
+        "twoWeeks": 33,
+        "long": 26
       }
     },
     {
@@ -1710,7 +1695,7 @@
       "tag": null,
       "measuredAt": "2026-11-30",
       "leadDays": 196,
-      "firms": 67,
+      "firms": 68,
       "index": {
         "short": 1,
         "week": 1,
@@ -1718,59 +1703,59 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 67,
+        "short": 68,
         "week": 67,
-        "twoWeeks": 65,
+        "twoWeeks": 66,
         "long": 60
       },
       "indexMeasured": {
-        "short": 67,
+        "short": 68,
         "week": 67,
-        "twoWeeks": 65,
+        "twoWeeks": 66,
         "long": 60
       },
       "dynamicIndex": {
-        "short": 1,
-        "week": 1,
-        "twoWeeks": 1,
-        "long": 1
+        "short": 1.08,
+        "week": 1.09,
+        "twoWeeks": 1.09,
+        "long": 1.08
       },
       "dynamicFirms": {
-        "short": 36,
-        "week": 37,
-        "twoWeeks": 35,
+        "short": 38,
+        "week": 39,
+        "twoWeeks": 36,
         "long": 32
       },
       "dynamicMeasured": {
-        "short": 36,
-        "week": 37,
-        "twoWeeks": 35,
+        "short": 38,
+        "week": 39,
+        "twoWeeks": 36,
         "long": 32
       },
-      "dynamicShare": 0.55,
+      "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 15,
-          "index": 1.09
+          "firms": 26,
+          "index": 1.16
         },
         "week": {
-          "firms": 17,
-          "index": 1.09
+          "firms": 28,
+          "index": 1.2
         },
         "twoWeeks": {
-          "firms": 16,
-          "index": 1.07
+          "firms": 26,
+          "index": 1.2
         },
         "long": {
-          "firms": 12,
-          "index": 1.13
+          "firms": 23,
+          "index": 1.19
         }
       },
       "movingCompanies": {
-        "short": 15,
-        "week": 17,
-        "twoWeeks": 16,
-        "long": 12
+        "short": 26,
+        "week": 28,
+        "twoWeeks": 26,
+        "long": 23
       },
       "stock": {
         "short": {
@@ -1794,7 +1779,7 @@
       "tag": "vara",
       "measuredAt": "2026-12-07",
       "leadDays": 217,
-      "firms": 70,
+      "firms": 73,
       "index": {
         "short": 1,
         "week": 1,
@@ -1802,59 +1787,59 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 69,
-        "week": 70,
-        "twoWeeks": 68,
+        "short": 72,
+        "week": 73,
+        "twoWeeks": 71,
         "long": 65
       },
       "indexMeasured": {
-        "short": 69,
-        "week": 70,
-        "twoWeeks": 68,
+        "short": 72,
+        "week": 73,
+        "twoWeeks": 71,
         "long": 65
       },
       "dynamicIndex": {
-        "short": 1,
-        "week": 1,
-        "twoWeeks": 1,
+        "short": 1.03,
+        "week": 1.05,
+        "twoWeeks": 1.05,
         "long": 1
       },
       "dynamicFirms": {
-        "short": 39,
-        "week": 41,
-        "twoWeeks": 40,
-        "long": 39
+        "short": 41,
+        "week": 44,
+        "twoWeeks": 41,
+        "long": 37
       },
       "dynamicMeasured": {
-        "short": 39,
-        "week": 41,
-        "twoWeeks": 40,
-        "long": 39
+        "short": 41,
+        "week": 44,
+        "twoWeeks": 41,
+        "long": 37
       },
       "dynamicShare": 0.6,
       "moving": {
         "short": {
           "firms": 25,
-          "index": 1.13
+          "index": 1.24
         },
         "week": {
-          "firms": 25,
-          "index": 1.15
+          "firms": 26,
+          "index": 1.23
         },
         "twoWeeks": {
-          "firms": 28,
-          "index": 1.11
+          "firms": 26,
+          "index": 1.2
         },
         "long": {
-          "firms": 29,
-          "index": 1.02
+          "firms": 21,
+          "index": 1.18
         }
       },
       "movingCompanies": {
         "short": 25,
-        "week": 25,
-        "twoWeeks": 28,
-        "long": 29
+        "week": 26,
+        "twoWeeks": 26,
+        "long": 21
       },
       "stock": {
         "short": {
@@ -1876,8 +1861,9 @@
     {
       "month": "2027-08",
       "tag": "vara",
-      "measuredAt": "2026-11-16",
-      "firms": 65,
+      "measuredAt": "2026-12-14",
+      "leadDays": 245,
+      "firms": 74,
       "index": {
         "short": 1,
         "week": 1,
@@ -1885,59 +1871,79 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 65,
-        "week": 64,
-        "twoWeeks": 64,
-        "long": 61
+        "short": 74,
+        "week": 73,
+        "twoWeeks": 72,
+        "long": 67
       },
       "indexMeasured": {
-        "short": 65,
-        "week": 64,
-        "twoWeeks": 64,
-        "long": 61
+        "short": 74,
+        "week": 73,
+        "twoWeeks": 72,
+        "long": 67
       },
       "dynamicIndex": {
-        "short": 1.21,
-        "week": 1.24,
-        "twoWeeks": 1.22,
-        "long": 1.27
+        "short": 1.01,
+        "week": 1,
+        "twoWeeks": 1.02,
+        "long": 1
       },
       "dynamicFirms": {
-        "short": 37,
-        "week": 38,
-        "twoWeeks": 37,
-        "long": 36
+        "short": 41,
+        "week": 42,
+        "twoWeeks": 40,
+        "long": 37
       },
       "dynamicMeasured": {
-        "short": 37,
-        "week": 38,
-        "twoWeeks": 37,
-        "long": 36
+        "short": 41,
+        "week": 42,
+        "twoWeeks": 40,
+        "long": 37
       },
       "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 29,
-          "index": 1.22
+          "firms": 30,
+          "index": 1.03
         },
         "week": {
           "firms": 32,
-          "index": 1.25
+          "index": 1.04
         },
         "twoWeeks": {
-          "firms": 30,
-          "index": 1.26
+          "firms": 31,
+          "index": 1.07
         },
         "long": {
-          "firms": 30,
-          "index": 1.28
+          "firms": 27,
+          "index": 1.09
         }
       },
       "movingCompanies": {
-        "short": 29,
+        "short": 30,
         "week": 32,
-        "twoWeeks": 30,
-        "long": 30
+        "twoWeeks": 31,
+        "long": 27
+      },
+      "stock": {
+        "short": {
+          "firms": 7,
+          "measured": 82,
+          "missingPct": 33
+        },
+        "week": {
+          "firms": 6,
+          "measured": 81,
+          "missingPct": 30
+        },
+        "twoWeeks": null,
+        "long": null
+      },
+      "stockCompanies": {
+        "short": 7,
+        "week": 6,
+        "twoWeeks": 0,
+        "long": 0
       }
     },
     {
@@ -1954,56 +1960,56 @@
       "indexFirms": {
         "short": 62,
         "week": 62,
-        "twoWeeks": 61,
-        "long": 58
+        "twoWeeks": 62,
+        "long": 57
       },
       "indexMeasured": {
         "short": 62,
         "week": 62,
-        "twoWeeks": 61,
-        "long": 58
+        "twoWeeks": 62,
+        "long": 57
       },
       "dynamicIndex": {
-        "short": 1,
-        "week": 1,
-        "twoWeeks": 1.03,
-        "long": 1.02
+        "short": 1.1,
+        "week": 1.08,
+        "twoWeeks": 1.14,
+        "long": 1.06
       },
       "dynamicFirms": {
-        "short": 34,
-        "week": 35,
-        "twoWeeks": 34,
-        "long": 33
+        "short": 35,
+        "week": 36,
+        "twoWeeks": 35,
+        "long": 32
       },
       "dynamicMeasured": {
-        "short": 34,
-        "week": 35,
-        "twoWeeks": 34,
-        "long": 33
+        "short": 35,
+        "week": 36,
+        "twoWeeks": 35,
+        "long": 32
       },
-      "dynamicShare": 0.55,
+      "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 23,
-          "index": 1.03
+          "firms": 27,
+          "index": 1.12
         },
         "week": {
-          "firms": 22,
-          "index": 1.04
+          "firms": 26,
+          "index": 1.17
         },
         "twoWeeks": {
-          "firms": 24,
-          "index": 1.07
+          "firms": 29,
+          "index": 1.24
         },
         "long": {
           "firms": 22,
-          "index": 1.04
+          "index": 1.18
         }
       },
       "movingCompanies": {
-        "short": 23,
-        "week": 22,
-        "twoWeeks": 24,
+        "short": 27,
+        "week": 26,
+        "twoWeeks": 29,
         "long": 22
       }
     },
@@ -2021,58 +2027,58 @@
       },
       "indexFirms": {
         "short": 64,
-        "week": 64,
+        "week": 63,
         "twoWeeks": 62,
         "long": 58
       },
       "indexMeasured": {
         "short": 64,
-        "week": 64,
+        "week": 63,
         "twoWeeks": 62,
         "long": 58
       },
       "dynamicIndex": {
-        "short": 1,
-        "week": 1,
-        "twoWeeks": 1,
-        "long": 1
+        "short": 1.02,
+        "week": 1.07,
+        "twoWeeks": 1.09,
+        "long": 1.03
       },
       "dynamicFirms": {
-        "short": 33,
-        "week": 34,
+        "short": 34,
+        "week": 35,
         "twoWeeks": 32,
         "long": 30
       },
       "dynamicMeasured": {
-        "short": 33,
-        "week": 34,
+        "short": 34,
+        "week": 35,
         "twoWeeks": 32,
         "long": 30
       },
       "dynamicShare": 0.55,
       "moving": {
         "short": {
-          "firms": 15,
-          "index": 1.03
+          "firms": 21,
+          "index": 1.1
         },
         "week": {
-          "firms": 17,
-          "index": 1.05
+          "firms": 22,
+          "index": 1.19
         },
         "twoWeeks": {
-          "firms": 14,
-          "index": 1.09
+          "firms": 20,
+          "index": 1.22
         },
         "long": {
-          "firms": 18,
-          "index": 1.01
+          "firms": 26,
+          "index": 1.05
         }
       },
       "movingCompanies": {
-        "short": 15,
-        "week": 17,
-        "twoWeeks": 14,
-        "long": 18
+        "short": 21,
+        "week": 22,
+        "twoWeeks": 20,
+        "long": 26
       },
       "stock": {
         "short": {
@@ -2096,7 +2102,7 @@
       "tag": null,
       "measuredAt": "2026-12-07",
       "leadDays": 343,
-      "firms": 65,
+      "firms": 67,
       "index": {
         "short": 1,
         "week": 1,
@@ -2104,59 +2110,127 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 64,
-        "week": 65,
-        "twoWeeks": 64,
-        "long": 62
+        "short": 67,
+        "week": 67,
+        "twoWeeks": 67,
+        "long": 63
       },
       "indexMeasured": {
-        "short": 64,
-        "week": 65,
-        "twoWeeks": 64,
-        "long": 62
+        "short": 67,
+        "week": 67,
+        "twoWeeks": 67,
+        "long": 63
       },
       "dynamicIndex": {
-        "short": 0.99,
-        "week": 0.98,
-        "twoWeeks": 0.92,
-        "long": 0.93
+        "short": 1,
+        "week": 1,
+        "twoWeeks": 1,
+        "long": 0.98
       },
       "dynamicFirms": {
-        "short": 34,
-        "week": 36,
-        "twoWeeks": 36,
-        "long": 36
+        "short": 36,
+        "week": 38,
+        "twoWeeks": 37,
+        "long": 35
       },
       "dynamicMeasured": {
-        "short": 34,
-        "week": 36,
-        "twoWeeks": 36,
-        "long": 36
+        "short": 36,
+        "week": 38,
+        "twoWeeks": 37,
+        "long": 35
       },
       "dynamicShare": 0.55,
       "moving": {
         "short": {
           "firms": 20,
-          "index": 0.83
+          "index": 0.97
         },
         "week": {
-          "firms": 20,
-          "index": 0.83
+          "firms": 22,
+          "index": 0.96
         },
         "twoWeeks": {
           "firms": 23,
-          "index": 0.81
+          "index": 0.93
         },
         "long": {
-          "firms": 26,
-          "index": 0.85
+          "firms": 22,
+          "index": 0.91
         }
       },
       "movingCompanies": {
         "short": 20,
-        "week": 20,
+        "week": 22,
         "twoWeeks": 23,
-        "long": 26
+        "long": 22
+      }
+    },
+    {
+      "month": "2027-12",
+      "tag": "craciun",
+      "measuredAt": "2026-12-14",
+      "leadDays": 364,
+      "firms": 62,
+      "index": {
+        "short": 1,
+        "week": 1,
+        "twoWeeks": 1,
+        "long": 1
+      },
+      "indexFirms": {
+        "short": 62,
+        "week": 60,
+        "twoWeeks": 60,
+        "long": 56
+      },
+      "indexMeasured": {
+        "short": 62,
+        "week": 60,
+        "twoWeeks": 60,
+        "long": 56
+      },
+      "dynamicIndex": {
+        "short": 0.92,
+        "week": 0.91,
+        "twoWeeks": 0.91,
+        "long": 1
+      },
+      "dynamicFirms": {
+        "short": 34,
+        "week": 33,
+        "twoWeeks": 31,
+        "long": 29
+      },
+      "dynamicMeasured": {
+        "short": 34,
+        "week": 33,
+        "twoWeeks": 31,
+        "long": 29
+      },
+      "dynamicShare": 0.55,
+      "moving": {
+        "short": {
+          "firms": 28,
+          "index": 0.87
+        },
+        "week": {
+          "firms": 29,
+          "index": 0.84
+        },
+        "twoWeeks": {
+          "firms": 28,
+          "index": 0.89
+        },
+        "long": {
+          "firms": 22,
+          "index": 0.96
+        }
+      },
+      "movingCompanies": {
+        "short": 28,
+        "week": 29,
+        "twoWeeks": 28,
+        "long": 22
       }
     }
   ],
@@ -2165,9 +2239,9 @@
       "id": "craciun-2026",
       "tag": "craciun",
       "pickup": "2026-12-23T10:00",
-      "measuredAt": "2026-12-07",
-      "leadDays": 16,
-      "firms": 66,
+      "measuredAt": "2026-12-14",
+      "leadDays": 9,
+      "firms": 71,
       "index": {
         "short": 1,
         "week": 1,
@@ -2175,82 +2249,78 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 66,
-        "week": 64,
-        "twoWeeks": 65,
-        "long": 65
+        "short": 71,
+        "week": 67,
+        "twoWeeks": 69,
+        "long": 67
       },
       "indexMeasured": {
-        "short": 66,
-        "week": 64,
-        "twoWeeks": 65,
-        "long": 65
+        "short": 71,
+        "week": 67,
+        "twoWeeks": 69,
+        "long": 67
       },
       "dynamicIndex": {
-        "short": 1.15,
-        "week": 1.13,
-        "twoWeeks": 1.14,
-        "long": 1.11
+        "short": 1.07,
+        "week": 1.06,
+        "twoWeeks": 1.09,
+        "long": 1.06
       },
       "dynamicFirms": {
-        "short": 37,
-        "week": 37,
-        "twoWeeks": 35,
+        "short": 40,
+        "week": 39,
+        "twoWeeks": 37,
         "long": 37
       },
       "dynamicMeasured": {
-        "short": 37,
-        "week": 37,
-        "twoWeeks": 35,
+        "short": 40,
+        "week": 39,
+        "twoWeeks": 37,
         "long": 37
       },
       "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 34,
-          "index": 1.17
+          "firms": 33,
+          "index": 1.1
         },
         "week": {
           "firms": 35,
-          "index": 1.15
+          "index": 1.07
         },
         "twoWeeks": {
-          "firms": 31,
-          "index": 1.16
+          "firms": 30,
+          "index": 1.14
         },
         "long": {
-          "firms": 31,
-          "index": 1.17
+          "firms": 29,
+          "index": 1.13
         }
       },
       "movingCompanies": {
-        "short": 34,
+        "short": 33,
         "week": 35,
-        "twoWeeks": 31,
-        "long": 31
+        "twoWeeks": 30,
+        "long": 29
       },
       "stock": {
         "short": {
-          "firms": 11,
-          "measured": 77,
-          "missingPct": 15
+          "firms": 7,
+          "measured": 78,
+          "missingPct": 22
         },
         "week": {
-          "firms": 11,
-          "measured": 77,
-          "missingPct": 15
+          "firms": 7,
+          "measured": 76,
+          "missingPct": 14
         },
-        "twoWeeks": {
-          "firms": 9,
-          "measured": 74,
-          "missingPct": 20
-        },
+        "twoWeeks": null,
         "long": null
       },
       "stockCompanies": {
-        "short": 11,
-        "week": 11,
-        "twoWeeks": 9,
+        "short": 7,
+        "week": 7,
+        "twoWeeks": 0,
         "long": 0
       }
     },
@@ -2258,9 +2328,9 @@
       "id": "revelion-2027",
       "tag": "revelion",
       "pickup": "2026-12-30T10:00",
-      "measuredAt": "2026-12-07",
-      "leadDays": 23,
-      "firms": 65,
+      "measuredAt": "2026-12-14",
+      "leadDays": 16,
+      "firms": 70,
       "index": {
         "short": 1,
         "week": 1,
@@ -2268,82 +2338,74 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 65,
-        "week": 62,
-        "twoWeeks": 64,
-        "long": 64
+        "short": 70,
+        "week": 65,
+        "twoWeeks": 68,
+        "long": 67
       },
       "indexMeasured": {
-        "short": 65,
-        "week": 62,
-        "twoWeeks": 64,
-        "long": 64
+        "short": 70,
+        "week": 65,
+        "twoWeeks": 68,
+        "long": 67
       },
       "dynamicIndex": {
-        "short": 1.13,
-        "week": 1.13,
-        "twoWeeks": 1.14,
-        "long": 1.08
+        "short": 1.05,
+        "week": 1.04,
+        "twoWeeks": 1.03,
+        "long": 1
       },
       "dynamicFirms": {
-        "short": 36,
-        "week": 35,
-        "twoWeeks": 34,
-        "long": 36
+        "short": 39,
+        "week": 37,
+        "twoWeeks": 36,
+        "long": 37
       },
       "dynamicMeasured": {
-        "short": 36,
-        "week": 35,
-        "twoWeeks": 34,
-        "long": 36
+        "short": 39,
+        "week": 37,
+        "twoWeeks": 36,
+        "long": 37
       },
       "dynamicShare": 0.55,
       "moving": {
         "short": {
-          "firms": 30,
-          "index": 1.2
+          "firms": 31,
+          "index": 1.08
         },
         "week": {
-          "firms": 31,
-          "index": 1.17
+          "firms": 33,
+          "index": 1.06
         },
         "twoWeeks": {
-          "firms": 31,
-          "index": 1.18
+          "firms": 29,
+          "index": 1.06
         },
         "long": {
           "firms": 28,
-          "index": 1.12
+          "index": 1.08
         }
       },
       "movingCompanies": {
-        "short": 30,
-        "week": 31,
-        "twoWeeks": 31,
+        "short": 31,
+        "week": 33,
+        "twoWeeks": 29,
         "long": 28
       },
       "stock": {
         "short": {
-          "firms": 9,
-          "measured": 75,
-          "missingPct": 20
+          "firms": 6,
+          "measured": 77,
+          "missingPct": 15
         },
-        "week": {
-          "firms": 8,
-          "measured": 75,
-          "missingPct": 39
-        },
-        "twoWeeks": {
-          "firms": 7,
-          "measured": 72,
-          "missingPct": 33
-        },
+        "week": null,
+        "twoWeeks": null,
         "long": null
       },
       "stockCompanies": {
-        "short": 9,
-        "week": 8,
-        "twoWeeks": 7,
+        "short": 6,
+        "week": 0,
+        "twoWeeks": 0,
         "long": 0
       }
     },
@@ -2351,9 +2413,9 @@
       "id": "vacanta-schi-2027",
       "tag": "vacanta-schi",
       "pickup": "2027-02-15T10:00",
-      "measuredAt": "2026-12-07",
-      "leadDays": 70,
-      "firms": 66,
+      "measuredAt": "2026-12-14",
+      "leadDays": 63,
+      "firms": 70,
       "index": {
         "short": 1,
         "week": 1,
@@ -2361,67 +2423,68 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 65,
-        "week": 66,
-        "twoWeeks": 63,
-        "long": 61
+        "short": 70,
+        "week": 67,
+        "twoWeeks": 67,
+        "long": 63
       },
       "indexMeasured": {
-        "short": 65,
-        "week": 66,
-        "twoWeeks": 63,
-        "long": 61
+        "short": 70,
+        "week": 67,
+        "twoWeeks": 67,
+        "long": 63
       },
       "dynamicIndex": {
-        "short": 0.93,
-        "week": 0.9,
-        "twoWeeks": 0.89,
-        "long": 0.88
+        "short": 0.88,
+        "week": 0.86,
+        "twoWeeks": 0.86,
+        "long": 0.87
       },
       "dynamicFirms": {
-        "short": 37,
-        "week": 39,
-        "twoWeeks": 36,
+        "short": 39,
+        "week": 38,
+        "twoWeeks": 37,
         "long": 35
       },
       "dynamicMeasured": {
-        "short": 37,
-        "week": 39,
-        "twoWeeks": 36,
+        "short": 39,
+        "week": 38,
+        "twoWeeks": 37,
         "long": 35
       },
-      "dynamicShare": 0.6,
+      "dynamicShare": 0.55,
       "moving": {
         "short": {
-          "firms": 26,
-          "index": 0.85
+          "firms": 30,
+          "index": 0.84
         },
         "week": {
-          "firms": 28,
+          "firms": 29,
           "index": 0.83
         },
         "twoWeeks": {
-          "firms": 27,
-          "index": 0.83
+          "firms": 30,
+          "index": 0.85
         },
         "long": {
-          "firms": 25,
-          "index": 0.82
+          "firms": 27,
+          "index": 0.83
         }
       },
       "movingCompanies": {
-        "short": 26,
-        "week": 28,
-        "twoWeeks": 27,
-        "long": 25
+        "short": 30,
+        "week": 29,
+        "twoWeeks": 30,
+        "long": 27
       }
     },
     {
       "id": "paste-2027",
       "tag": "paste",
-      "pickup": "2027-04-26T10:00",
-      "measuredAt": "2026-11-09",
-      "firms": 64,
+      "pickup": "2027-04-29T10:00",
+      "measuredAt": "2026-12-14",
+      "leadDays": 136,
+      "firms": 71,
       "index": {
         "short": 1,
         "week": 1,
@@ -2429,59 +2492,59 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 64,
-        "week": 64,
-        "twoWeeks": 62,
-        "long": 60
+        "short": 71,
+        "week": 71,
+        "twoWeeks": 68,
+        "long": 66
       },
       "indexMeasured": {
-        "short": 64,
-        "week": 64,
-        "twoWeeks": 62,
-        "long": 60
+        "short": 71,
+        "week": 71,
+        "twoWeeks": 68,
+        "long": 66
       },
       "dynamicIndex": {
-        "short": 1,
-        "week": 1,
-        "twoWeeks": 1.01,
-        "long": 1.04
+        "short": 0.99,
+        "week": 0.97,
+        "twoWeeks": 0.96,
+        "long": 0.96
       },
       "dynamicFirms": {
-        "short": 38,
-        "week": 39,
-        "twoWeeks": 38,
+        "short": 40,
+        "week": 42,
+        "twoWeeks": 40,
         "long": 38
       },
       "dynamicMeasured": {
-        "short": 38,
-        "week": 39,
-        "twoWeeks": 38,
+        "short": 40,
+        "week": 42,
+        "twoWeeks": 40,
         "long": 38
       },
       "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 27,
-          "index": 1.03
+          "firms": 35,
+          "index": 0.94
         },
         "week": {
-          "firms": 28,
-          "index": 1.06
+          "firms": 35,
+          "index": 0.91
         },
         "twoWeeks": {
-          "firms": 27,
-          "index": 1.08
+          "firms": 37,
+          "index": 0.93
         },
         "long": {
-          "firms": 29,
-          "index": 1.11
+          "firms": 31,
+          "index": 0.93
         }
       },
       "movingCompanies": {
-        "short": 27,
-        "week": 28,
-        "twoWeeks": 27,
-        "long": 29
+        "short": 35,
+        "week": 35,
+        "twoWeeks": 37,
+        "long": 31
       }
     },
     {
@@ -2490,7 +2553,7 @@
       "pickup": "2027-06-17T10:00",
       "measuredAt": "2026-11-30",
       "leadDays": 199,
-      "firms": 44,
+      "firms": 43,
       "index": {
         "short": 1,
         "week": 1,
@@ -2499,21 +2562,21 @@
       },
       "indexFirms": {
         "short": 43,
-        "week": 44,
+        "week": 43,
         "twoWeeks": 41,
         "long": 39
       },
       "indexMeasured": {
         "short": 43,
-        "week": 44,
+        "week": 43,
         "twoWeeks": 41,
         "long": 39
       },
       "dynamicIndex": {
-        "short": 1,
-        "week": 1,
-        "twoWeeks": 1,
-        "long": 1
+        "short": 1.1,
+        "week": 1.12,
+        "twoWeeks": 1.1,
+        "long": 1.09
       },
       "dynamicFirms": {
         "short": 24,
@@ -2527,30 +2590,30 @@
         "twoWeeks": 22,
         "long": 20
       },
-      "dynamicShare": 0.55,
+      "dynamicShare": 0.6,
       "moving": {
         "short": {
-          "firms": 10,
-          "index": 1.09
+          "firms": 17,
+          "index": 1.14
         },
         "week": {
-          "firms": 11,
-          "index": 1.09
+          "firms": 17,
+          "index": 1.29
         },
         "twoWeeks": {
-          "firms": 13,
-          "index": 1.07
+          "firms": 17,
+          "index": 1.22
         },
         "long": {
-          "firms": 7,
-          "index": 1.1
+          "firms": 14,
+          "index": 1.18
         }
       },
       "movingCompanies": {
-        "short": 10,
-        "week": 11,
-        "twoWeeks": 13,
-        "long": 7
+        "short": 17,
+        "week": 17,
+        "twoWeeks": 17,
+        "long": 14
       }
     },
     {
@@ -2559,7 +2622,7 @@
       "pickup": "2027-08-12T10:00",
       "measuredAt": "2026-12-07",
       "leadDays": 248,
-      "firms": 66,
+      "firms": 67,
       "index": {
         "short": 1,
         "week": 1,
@@ -2567,59 +2630,128 @@
         "long": 1
       },
       "indexFirms": {
-        "short": 63,
-        "week": 66,
-        "twoWeeks": 60,
-        "long": 61
+        "short": 64,
+        "week": 67,
+        "twoWeeks": 63,
+        "long": 62
       },
       "indexMeasured": {
-        "short": 63,
-        "week": 66,
-        "twoWeeks": 60,
-        "long": 61
+        "short": 64,
+        "week": 67,
+        "twoWeeks": 63,
+        "long": 62
       },
       "dynamicIndex": {
-        "short": 1.02,
-        "week": 1,
-        "twoWeeks": 1,
-        "long": 1
+        "short": 1.04,
+        "week": 1.03,
+        "twoWeeks": 1.05,
+        "long": 1.03
       },
       "dynamicFirms": {
         "short": 34,
-        "week": 38,
-        "twoWeeks": 34,
-        "long": 35
+        "week": 39,
+        "twoWeeks": 35,
+        "long": 34
       },
       "dynamicMeasured": {
         "short": 34,
-        "week": 38,
-        "twoWeeks": 34,
-        "long": 35
+        "week": 39,
+        "twoWeeks": 35,
+        "long": 34
       },
       "dynamicShare": 0.6,
       "moving": {
         "short": {
           "firms": 24,
-          "index": 1.11
+          "index": 1.18
         },
         "week": {
-          "firms": 25,
-          "index": 1.17
+          "firms": 24,
+          "index": 1.25
         },
         "twoWeeks": {
-          "firms": 28,
-          "index": 1.04
+          "firms": 26,
+          "index": 1.21
         },
         "long": {
-          "firms": 27,
-          "index": 1.09
+          "firms": 22,
+          "index": 1.12
         }
       },
       "movingCompanies": {
         "short": 24,
-        "week": 25,
-        "twoWeeks": 28,
-        "long": 27
+        "week": 24,
+        "twoWeeks": 26,
+        "long": 22
+      }
+    },
+    {
+      "id": "1-decembrie-2027",
+      "tag": "1-decembrie",
+      "pickup": "2027-11-29T10:00",
+      "measuredAt": "2026-12-14",
+      "leadDays": 350,
+      "firms": 59,
+      "index": {
+        "short": 1,
+        "week": 1,
+        "twoWeeks": 1,
+        "long": 1
+      },
+      "indexFirms": {
+        "short": 59,
+        "week": 58,
+        "twoWeeks": 57,
+        "long": 54
+      },
+      "indexMeasured": {
+        "short": 59,
+        "week": 58,
+        "twoWeeks": 57,
+        "long": 54
+      },
+      "dynamicIndex": {
+        "short": 0.89,
+        "week": 0.85,
+        "twoWeeks": 0.87,
+        "long": 0.95
+      },
+      "dynamicFirms": {
+        "short": 32,
+        "week": 32,
+        "twoWeeks": 29,
+        "long": 28
+      },
+      "dynamicMeasured": {
+        "short": 32,
+        "week": 32,
+        "twoWeeks": 29,
+        "long": 28
+      },
+      "dynamicShare": 0.55,
+      "moving": {
+        "short": {
+          "firms": 24,
+          "index": 0.83
+        },
+        "week": {
+          "firms": 26,
+          "index": 0.83
+        },
+        "twoWeeks": {
+          "firms": 25,
+          "index": 0.86
+        },
+        "long": {
+          "firms": 22,
+          "index": 0.93
+        }
+      },
+      "movingCompanies": {
+        "short": 24,
+        "week": 26,
+        "twoWeeks": 25,
+        "long": 22
       }
     }
   ],
@@ -2692,13 +2824,18 @@
       "date": "2026-12-07",
       "classificationVersion": "rentiva-2026-10-v3-b8d7302b:32dff4164db9:44136fa355b3:caroserie-baza-1:generatie-recenta-1:full-casco-5",
       "index": 43
+    },
+    {
+      "date": "2026-12-14",
+      "classificationVersion": "rentiva-2026-10-v3-b8d7302b:32dff4164db9:44136fa355b3:caroserie-baza-1:generatie-recenta-1:full-casco-5",
+      "index": 49
     }
   ],
   "index": {
-    "short": 52,
-    "week": 43,
-    "twoWeeks": 40,
-    "long": 37
+    "short": 59,
+    "week": 49,
+    "twoWeeks": 44,
+    "long": 39
   },
   "depositFirmsUsed": 100,
   "depositIndex": {
